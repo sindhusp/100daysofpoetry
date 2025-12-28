@@ -1,0 +1,11 @@
+title: Tamil Blog
+description: A collection of Tamil content powered by AI
+baseurl: ""
+url: ""
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+lang: ta
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
